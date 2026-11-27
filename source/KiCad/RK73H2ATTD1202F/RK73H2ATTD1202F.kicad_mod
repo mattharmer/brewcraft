@@ -1,0 +1,179 @@
+(footprint "RK73H2ATTD1202F"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.04 -3.94 0)
+		(layer "F.SilkS")
+		(uuid "3b072ebc-06d0-4b50-bc38-c12eb751f505")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Value" "RK73H2ATTD1202F"
+		(at 0.01 5.01 0)
+		(layer "F.Fab")
+		(uuid "45378e84-9aad-4104-92d8-5af450248154")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Footprint" "RK73H2ATTD1202F"
+		(at 0.01 3.33 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7ef9c85-3e32-4d81-ae0d-21feb8d23e54")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a46cce65-e950-48ce-9602-a454c0df7db1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "12 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric)"
+		(at 0.01 7.06 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ac77c0b6-a6c1-4211-b5b2-b355365754fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.18 -0.68)
+		(end 0.18 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0bb6b2e-621a-4d6f-8df3-ca165461996c")
+	)
+	(fp_line
+		(start -0.18 0.68)
+		(end 0.18 0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "940f1c04-8fb1-4583-ac29-f28f23924167")
+	)
+	(fp_line
+		(start -1.708 -0.94)
+		(end 1.708 -0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd39365e-0533-4b16-b53e-13ef455724d9")
+	)
+	(fp_line
+		(start -1.708 0.94)
+		(end -1.708 -0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d5ccd992-2043-4492-9aaa-bf611aecfe5f")
+	)
+	(fp_line
+		(start -1.708 0.94)
+		(end 1.708 0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "965a3f75-1efa-4d94-bc24-166984a1d460")
+	)
+	(fp_line
+		(start 1.708 0.94)
+		(end 1.708 -0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "19b59d84-8400-46c0-b7dd-3d40f207d64c")
+	)
+	(fp_line
+		(start -1.1 0.68)
+		(end -1.1 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "145f7a8a-ac5a-4438-a3a2-46b5338a0641")
+	)
+	(fp_line
+		(start 1.1 -0.68)
+		(end -1.1 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd996368-5abc-4b9b-a522-700b7083b380")
+	)
+	(fp_line
+		(start 1.1 0.68)
+		(end -1.1 0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "32c67495-cd4f-4b13-a6c6-d5c0ba903bf1")
+	)
+	(fp_line
+		(start 1.1 0.68)
+		(end 1.1 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6f9eac0-6ceb-46de-8e16-eac42fd87f81")
+	)
+	(pad "1" smd rect
+		(at -0.978 0)
+		(size 0.96 1.38)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "5d4039c5-1a8c-40ae-8f73-a7c111da6e91")
+	)
+	(pad "2" smd rect
+		(at 0.978 0)
+		(size 0.96 1.38)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "e88621a7-c753-409a-87c6-5aed50b99c81")
+	)
+)
